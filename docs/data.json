@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T20:07:31+00:00",
+ "generated_at": "2026-12-01T00:12:38+00:00",
  "defaults": {
   "min_purchase_value": 50000,
   "min_cluster_size": 2,
@@ -2147,6 +2147,26 @@
    "total_value": 58013.25
   },
   {
+   "company_name": "Agora, Inc.",
+   "ticker": "API",
+   "insider_name": "Zhao Bin",
+   "insider_title": "Chief Executive Officer",
+   "shares": 35911.0,
+   "price_per_share": 3.2197,
+   "transaction_date": "2026-11-24",
+   "total_value": 115622.65
+  },
+  {
+   "company_name": "Agora, Inc.",
+   "ticker": "API",
+   "insider_name": "Zhao Bin",
+   "insider_title": "Chief Executive Officer",
+   "shares": 36697.0,
+   "price_per_share": 3.1624,
+   "transaction_date": "2026-11-25",
+   "total_value": 116050.59
+  },
+  {
    "company_name": "Applied Digital Corp.",
    "ticker": "APLD",
    "insider_name": "Zhang Jason Gechen",
@@ -3705,6 +3725,36 @@
    "price_per_share": 19.1855,
    "transaction_date": "2026-09-02",
    "total_value": 251809.69
+  },
+  {
+   "company_name": "BETA Technologies, Inc.",
+   "ticker": "BETA",
+   "insider_name": "Stone Michael Robert",
+   "insider_title": "Director",
+   "shares": 40000.0,
+   "price_per_share": 15.7406,
+   "transaction_date": "2026-11-24",
+   "total_value": 629624.0
+  },
+  {
+   "company_name": "BETA Technologies, Inc.",
+   "ticker": "BETA",
+   "insider_name": "Stone Michael Robert",
+   "insider_title": "Director",
+   "shares": 40000.0,
+   "price_per_share": 15.7812,
+   "transaction_date": "2026-11-25",
+   "total_value": 631248.0
+  },
+  {
+   "company_name": "BETA Technologies, Inc.",
+   "ticker": "BETA",
+   "insider_name": "Stone Michael Robert",
+   "insider_title": "Director",
+   "shares": 20000.0,
+   "price_per_share": 17.053,
+   "transaction_date": "2026-11-27",
+   "total_value": 341060.0
   },
   {
    "company_name": "Bank First Corp",
@@ -5327,6 +5377,16 @@
    "total_value": 550000.5
   },
   {
+   "company_name": "Cheche Group Inc.",
+   "ticker": "CCG",
+   "insider_name": "Zhang Lei",
+   "insider_title": "Chief Executive Officer",
+   "shares": 120000.0,
+   "price_per_share": 10.36,
+   "transaction_date": "2026-11-25",
+   "total_value": 1243200.0
+  },
+  {
    "company_name": "CCH Holdings Ltd",
    "ticker": "CCHH",
    "insider_name": "Goh Kok E",
@@ -5745,6 +5805,16 @@
    "price_per_share": 23.03,
    "transaction_date": "2026-08-13",
    "total_value": 492842.0
+  },
+  {
+   "company_name": "Caledonia Mining Corp Plc",
+   "ticker": "CMCL",
+   "insider_name": "Wildeschutt Geralda",
+   "insider_title": "Director",
+   "shares": 4988.0,
+   "price_per_share": 17.69,
+   "transaction_date": "2026-11-26",
+   "total_value": 88237.72
   },
   {
    "company_name": "COLUMBUS MCKINNON CORP",
@@ -10087,6 +10157,16 @@
    "total_value": 1117600.0
   },
   {
+   "company_name": "GLOBUS MARITIME LTD",
+   "ticker": "GLBS",
+   "insider_name": "Feidakis Georgios",
+   "insider_title": "Director",
+   "shares": 90000.0,
+   "price_per_share": 2.45,
+   "transaction_date": "2026-11-24",
+   "total_value": 220500.0
+  },
+  {
    "company_name": "Liberty Capital Corp/NV",
    "ticker": "GLIBK",
    "insider_name": "MALONE JOHN C",
@@ -11545,6 +11625,26 @@
    "price_per_share": 1.62,
    "transaction_date": "2026-08-18",
    "total_value": 1620000.0
+  },
+  {
+   "company_name": "IES Holdings, Inc.",
+   "ticker": "IESC",
+   "insider_name": "Gendell David B.",
+   "insider_title": "Director",
+   "shares": 3000.0,
+   "price_per_share": 163.0,
+   "transaction_date": "2026-11-24",
+   "total_value": 489000.0
+  },
+  {
+   "company_name": "IES Holdings, Inc.",
+   "ticker": "IESC",
+   "insider_name": "Gendell David B.",
+   "insider_title": "Director",
+   "shares": 1000.0,
+   "price_per_share": 164.0,
+   "transaction_date": "2026-11-24",
+   "total_value": 164000.0
   },
   {
    "company_name": "INNOVATIVE INDUSTRIAL PROPERTIES INC",
@@ -13245,6 +13345,36 @@
    "price_per_share": 0.6075,
    "transaction_date": "2026-11-23",
    "total_value": 205703.75
+  },
+  {
+   "company_name": "STANDARD BIOTOOLS INC.",
+   "ticker": "LAB",
+   "insider_name": "Casdin Partners Master Fund, L.P.",
+   "insider_title": "Director",
+   "shares": 3361393.0,
+   "price_per_share": 0.5908,
+   "transaction_date": "2026-11-24",
+   "total_value": 1985910.98
+  },
+  {
+   "company_name": "STANDARD BIOTOOLS INC.",
+   "ticker": "LAB",
+   "insider_name": "Casdin Partners Master Fund, L.P.",
+   "insider_title": "Director",
+   "shares": 100000.0,
+   "price_per_share": 0.6217,
+   "transaction_date": "2026-11-25",
+   "total_value": 62170.0
+  },
+  {
+   "company_name": "STANDARD BIOTOOLS INC.",
+   "ticker": "LAB",
+   "insider_name": "Casdin Partners Master Fund, L.P.",
+   "insider_title": "Director",
+   "shares": 85000.0,
+   "price_per_share": 0.6395,
+   "transaction_date": "2026-11-27",
+   "total_value": 54357.5
   },
   {
    "company_name": "LITHIUM AMERICAS CORP.",
@@ -15225,16 +15355,6 @@
    "price_per_share": 60.53,
    "transaction_date": "2026-11-17",
    "total_value": 90795.0
-  },
-  {
-   "company_name": "NewGenIvf Group Ltd",
-   "ticker": "NIVF",
-   "insider_name": "Cheung Kong Yiu",
-   "insider_title": "Director",
-   "shares": 500000.0,
-   "price_per_share": 1.33,
-   "transaction_date": "2026-06-02",
-   "total_value": 665000.0
   },
   {
    "company_name": "NewGenIvf Group Ltd",
@@ -18017,6 +18137,16 @@
    "total_value": 211677.85
   },
   {
+   "company_name": "Quanterix Corp",
+   "ticker": "QTRX",
+   "insider_name": "DONNELLY WILLIAM P",
+   "insider_title": "Director",
+   "shares": 250000.0,
+   "price_per_share": 2.17,
+   "transaction_date": "2026-11-24",
+   "total_value": 542500.0
+  },
+  {
    "company_name": "FreightCar America, Inc.",
    "ticker": "RAIL",
    "insider_name": "Gil Benavides Jesus Salvador",
@@ -19217,6 +19347,16 @@
    "total_value": 601231.71
   },
   {
+   "company_name": "Skydance Corp",
+   "ticker": "SKYD",
+   "insider_name": "Cardinale Gerald J.",
+   "insider_title": "Director",
+   "shares": 15060.0,
+   "price_per_share": 6.6481,
+   "transaction_date": "2026-11-24",
+   "total_value": 100120.39
+  },
+  {
    "company_name": "Sky Harbour Group Corp",
    "ticker": "SKYH",
    "insider_name": "GESSOW ANDREW J",
@@ -19465,6 +19605,16 @@
    "price_per_share": 6.47,
    "transaction_date": "2026-11-13",
    "total_value": 125518.0
+  },
+  {
+   "company_name": "SuperCom Ltd",
+   "ticker": "SPCB",
+   "insider_name": "Trabelsi Arie",
+   "insider_title": "Director",
+   "shares": 9419.0,
+   "price_per_share": 6.67,
+   "transaction_date": "2026-11-24",
+   "total_value": 62824.73
   },
   {
    "company_name": "SIMON PROPERTY GROUP INC.",
@@ -22305,6 +22455,16 @@
    "price_per_share": 64.95,
    "transaction_date": "2026-11-24",
    "total_value": 324750.0
+  },
+  {
+   "company_name": "WeRide Inc.",
+   "ticker": "WRD",
+   "insider_name": "Han Tony Xu",
+   "insider_title": "Chairman and CEO",
+   "shares": 597918.0,
+   "price_per_share": 0.9933,
+   "transaction_date": "2026-11-24",
+   "total_value": 593911.95
   },
   {
    "company_name": "TERAWULF INC.",
