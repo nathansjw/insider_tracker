@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:23:24+00:00",
+ "generated_at": "2026-12-15T08:54:37+00:00",
  "defaults": {
   "min_purchase_value": 50000,
   "min_cluster_size": 2,
@@ -695,6 +695,16 @@
    "price_per_share": 11.5,
    "transaction_date": "2026-11-23",
    "total_value": 57500.0
+  },
+  {
+   "company_name": "AUDIOEYE INC",
+   "ticker": "AEYE",
+   "insider_name": "HAWKINS JAMES B",
+   "insider_title": "Director",
+   "shares": 6000.0,
+   "price_per_share": 12.7533,
+   "transaction_date": "2026-12-11",
+   "total_value": 76519.8
   },
   {
    "company_name": "Advanced Flower Capital Inc.",
@@ -2197,6 +2207,26 @@
    "total_value": 133216.39
   },
   {
+   "company_name": "Agora, Inc.",
+   "ticker": "API",
+   "insider_name": "Zhao Bin",
+   "insider_title": "Chief Executive Officer",
+   "shares": 38311.0,
+   "price_per_share": 3.362,
+   "transaction_date": "2026-12-10",
+   "total_value": 128801.58
+  },
+  {
+   "company_name": "Agora, Inc.",
+   "ticker": "API",
+   "insider_name": "Zhao Bin",
+   "insider_title": "Chief Executive Officer",
+   "shares": 21769.0,
+   "price_per_share": 3.5268,
+   "transaction_date": "2026-12-11",
+   "total_value": 76774.91
+  },
+  {
    "company_name": "Applied Digital Corp.",
    "ticker": "APLD",
    "insider_name": "Zhang Jason Gechen",
@@ -2347,6 +2377,16 @@
    "total_value": 95094.62
   },
   {
+   "company_name": "ACCURAY INC",
+   "ticker": "ARAY",
+   "insider_name": "WHITTERS JOSEPH E",
+   "insider_title": "Director",
+   "shares": 25000.0,
+   "price_per_share": 4.023,
+   "transaction_date": "2026-12-10",
+   "total_value": 100575.0
+  },
+  {
    "company_name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
    "ticker": "ARE",
    "insider_name": "MARCUS JOEL S",
@@ -2385,6 +2425,16 @@
    "price_per_share": 37.76,
    "transaction_date": "2026-11-17",
    "total_value": 99837.44
+  },
+  {
+   "company_name": "ARROW FINANCIAL CORP",
+   "ticker": "AROW",
+   "insider_name": "Wise Andrew J",
+   "insider_title": "SEVP, Chief Risk Officer",
+   "shares": 2362.0,
+   "price_per_share": 35.66,
+   "transaction_date": "2026-12-09",
+   "total_value": 84228.92
   },
   {
    "company_name": "Armour Residential REIT, Inc.",
@@ -2745,6 +2795,16 @@
    "price_per_share": 0.77,
    "transaction_date": "2026-11-24",
    "total_value": 98098.0
+  },
+  {
+   "company_name": "AMERICAN VANGUARD CORP",
+   "ticker": "AVD",
+   "insider_name": "McDougal Rubin J",
+   "insider_title": "Director",
+   "shares": 72000.0,
+   "price_per_share": 0.71,
+   "transaction_date": "2026-12-11",
+   "total_value": 51120.0
   },
   {
    "company_name": "AEVEX Corp.",
@@ -3687,6 +3747,16 @@
    "total_value": 1002520.0
   },
   {
+   "company_name": "Barings BDC, Inc.",
+   "ticker": "BBDC",
+   "insider_name": "Mulhern Mark F",
+   "insider_title": "Director",
+   "shares": 31606.0,
+   "price_per_share": 7.85,
+   "transaction_date": "2026-12-11",
+   "total_value": 248107.1
+  },
+  {
    "company_name": "Beacon Financial Corp",
    "ticker": "BBT",
    "insider_name": "Hollister Thomas J",
@@ -4007,6 +4077,26 @@
    "total_value": 441850.0
   },
   {
+   "company_name": "Bunge Global SA",
+   "ticker": "BG",
+   "insider_name": "Isman Adrian",
+   "insider_title": "Director",
+   "shares": 1700.0,
+   "price_per_share": 88.01,
+   "transaction_date": "2026-12-09",
+   "total_value": 149617.0
+  },
+  {
+   "company_name": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
+   "ticker": "BGH",
+   "insider_name": "Mulhern Mark F",
+   "insider_title": "Director",
+   "shares": 21000.0,
+   "price_per_share": 11.91,
+   "transaction_date": "2026-12-11",
+   "total_value": 250110.0
+  },
+  {
    "company_name": "B&G Foods, Inc.",
    "ticker": "BGS",
    "insider_name": "Mills Robert D",
@@ -4205,6 +4295,16 @@
    "price_per_share": 70.7543,
    "transaction_date": "2026-11-13",
    "total_value": 106131.45
+  },
+  {
+   "company_name": "Burke & Herbert Financial Services Corp.",
+   "ticker": "BHRB",
+   "insider_name": "Riojas Jose David",
+   "insider_title": "Director",
+   "shares": 1000.0,
+   "price_per_share": 67.25,
+   "transaction_date": "2026-12-11",
+   "total_value": 67250.0
   },
   {
    "company_name": "Brookdale Senior Living Inc.",
@@ -4617,6 +4717,16 @@
    "total_value": 2087850.0
   },
   {
+   "company_name": "Borr Drilling Ltd",
+   "ticker": "BORR",
+   "insider_name": "Vaaler Magnus",
+   "insider_title": "Chief Financial Officer",
+   "shares": 550000.0,
+   "price_per_share": 1.66,
+   "transaction_date": "2026-12-09",
+   "total_value": 913000.0
+  },
+  {
    "company_name": "BANK OF THE JAMES FINANCIAL GROUP INC",
    "ticker": "BOTJ",
    "insider_name": "FOSTER WATT R JR",
@@ -4927,6 +5037,16 @@
    "total_value": 109056.0
   },
   {
+   "company_name": "Bluerock Private Real Estate Fund",
+   "ticker": "BPRE",
+   "insider_name": "KAMFAR RAMIN",
+   "insider_title": "Director",
+   "shares": 6000.0,
+   "price_per_share": 11.4948,
+   "transaction_date": "2026-12-10",
+   "total_value": 68968.8
+  },
+  {
    "company_name": "Princeton Bancorp, Inc.",
    "ticker": "BPRN",
    "insider_name": "TUCHMAN MARTIN",
@@ -5115,6 +5235,26 @@
    "price_per_share": 13.2868,
    "transaction_date": "2026-11-24",
    "total_value": 295259.27
+  },
+  {
+   "company_name": "Black Stone Minerals, L.P.",
+   "ticker": "BSM",
+   "insider_name": "Carter Thomas L Jr",
+   "insider_title": "Executive Chairman",
+   "shares": 35000.0,
+   "price_per_share": 13.4474,
+   "transaction_date": "2026-12-10",
+   "total_value": 470659.0
+  },
+  {
+   "company_name": "Black Stone Minerals, L.P.",
+   "ticker": "BSM",
+   "insider_name": "Carter Thomas L Jr",
+   "insider_title": "Executive Chairman",
+   "shares": 21000.0,
+   "price_per_share": 13.1159,
+   "transaction_date": "2026-12-11",
+   "total_value": 275433.9
   },
   {
    "company_name": "BOSTON SCIENTIFIC CORP",
@@ -5807,6 +5947,26 @@
    "total_value": 63741.86
   },
   {
+   "company_name": "CECO ENVIRONMENTAL CORP",
+   "ticker": "CECO",
+   "insider_name": "WALLMAN RICHARD F",
+   "insider_title": "Director",
+   "shares": 10000.0,
+   "price_per_share": 54.6826,
+   "transaction_date": "2026-12-10",
+   "total_value": 546826.0
+  },
+  {
+   "company_name": "CECO ENVIRONMENTAL CORP",
+   "ticker": "CECO",
+   "insider_name": "Mannarino Claudio A",
+   "insider_title": "Director",
+   "shares": 1000.0,
+   "price_per_share": 53.5488,
+   "transaction_date": "2026-12-11",
+   "total_value": 53548.8
+  },
+  {
    "company_name": "Constellation Energy Corp",
    "ticker": "CEG",
    "insider_name": "CRANDALL ROGER W",
@@ -5815,6 +5975,16 @@
    "price_per_share": 278.6206,
    "transaction_date": "2026-08-11",
    "total_value": 417930.9
+  },
+  {
+   "company_name": "Celcuity Inc.",
+   "ticker": "CELC",
+   "insider_name": "GRYSKA DAVID W",
+   "insider_title": "Director",
+   "shares": 1269.9793,
+   "price_per_share": 66.9302,
+   "transaction_date": "2026-12-10",
+   "total_value": 84999.97
   },
   {
    "company_name": "Celsius Holdings, Inc.",
@@ -6085,6 +6255,16 @@
    "price_per_share": 17.69,
    "transaction_date": "2026-11-26",
    "total_value": 88237.72
+  },
+  {
+   "company_name": "Caledonia Mining Corp Plc",
+   "ticker": "CMCL",
+   "insider_name": "Ndlovu July",
+   "insider_title": "Director",
+   "shares": 5500.0,
+   "price_per_share": 18.91,
+   "transaction_date": "2026-12-10",
+   "total_value": 104005.0
   },
   {
    "company_name": "COLUMBUS MCKINNON CORP",
@@ -7027,6 +7207,16 @@
    "total_value": 116768.07
   },
   {
+   "company_name": "Cosan S.A.",
+   "ticker": "CSANY",
+   "insider_name": "Cordes Burkhard Otto",
+   "insider_title": "Director",
+   "shares": 160000.0,
+   "price_per_share": 3.14,
+   "transaction_date": "2026-12-10",
+   "total_value": 502400.0
+  },
+  {
    "company_name": "Csquare, Inc.",
    "ticker": "CSQR",
    "insider_name": "Kelley Philip M",
@@ -7405,6 +7595,26 @@
    "price_per_share": 3.75,
    "transaction_date": "2026-11-20",
    "total_value": 187500.0
+  },
+  {
+   "company_name": "Crimson Wine Group, Ltd",
+   "ticker": "CWGL",
+   "insider_name": "STEINBERG JOSEPH S",
+   "insider_title": "Director",
+   "shares": 52897.0,
+   "price_per_share": 3.74,
+   "transaction_date": "2026-12-10",
+   "total_value": 197834.78
+  },
+  {
+   "company_name": "Crimson Wine Group, Ltd",
+   "ticker": "CWGL",
+   "insider_name": "Cumming John D.",
+   "insider_title": "Director",
+   "shares": 52895.0,
+   "price_per_share": 3.74,
+   "transaction_date": "2026-12-10",
+   "total_value": 197827.3
   },
   {
    "company_name": "CEMEX SAB DE CV",
@@ -8337,6 +8547,26 @@
    "total_value": 160893.9
   },
   {
+   "company_name": "ECARX Holdings Inc.",
+   "ticker": "ECX",
+   "insider_name": "Shen Ziyu",
+   "insider_title": "Chief Executive Officer",
+   "shares": 539900.0,
+   "price_per_share": 0.9592,
+   "transaction_date": "2026-12-10",
+   "total_value": 517872.08
+  },
+  {
+   "company_name": "ECARX Holdings Inc.",
+   "ticker": "ECX",
+   "insider_name": "Shen Ziyu",
+   "insider_title": "Chief Executive Officer",
+   "shares": 1019300.0,
+   "price_per_share": 0.9306,
+   "transaction_date": "2026-12-11",
+   "total_value": 948560.58
+  },
+  {
    "company_name": "EURONET WORLDWIDE, INC.",
    "ticker": "EEFT",
    "insider_name": "MCDONNELL THOMAS A",
@@ -8965,6 +9195,16 @@
    "price_per_share": 18.94,
    "transaction_date": "2026-11-27",
    "total_value": 11364000.0
+  },
+  {
+   "company_name": "ETHAN ALLEN INTERIORS INC",
+   "ticker": "ETD",
+   "insider_name": "Oblak Steve",
+   "insider_title": "Director",
+   "shares": 5000.0,
+   "price_per_share": 14.1561,
+   "transaction_date": "2026-12-10",
+   "total_value": 70780.5
   },
   {
    "company_name": "Eaton Corp plc",
@@ -10477,6 +10717,26 @@
    "total_value": 54087.0
   },
   {
+   "company_name": "Gladstone Alternative Income Fund",
+   "ticker": "GAIIX",
+   "insider_name": "GLADSTONE DAVID",
+   "insider_title": "Chief Executive Officer",
+   "shares": 25774.478,
+   "price_per_share": 10.61,
+   "transaction_date": "2026-12-09",
+   "total_value": 273467.21
+  },
+  {
+   "company_name": "Gladstone Alternative Income Fund",
+   "ticker": "GAIIX",
+   "insider_name": "GLADSTONE DAVID",
+   "insider_title": "Chief Executive Officer",
+   "shares": 11586.82,
+   "price_per_share": 9.93,
+   "transaction_date": "2026-12-09",
+   "total_value": 115057.12
+  },
+  {
    "company_name": "GENERAL AMERICAN INVESTORS CO INC",
    "ticker": "GAM",
    "insider_name": "Stark Eugene S",
@@ -10535,6 +10795,16 @@
    "price_per_share": 22.0,
    "transaction_date": "2026-12-01",
    "total_value": 220000.0
+  },
+  {
+   "company_name": "GameSquare Holdings, Inc.",
+   "ticker": "GAME",
+   "insider_name": "Porter Stuart D",
+   "insider_title": "Director",
+   "shares": 323000.0,
+   "price_per_share": 1.6,
+   "transaction_date": "2026-12-09",
+   "total_value": 516800.0
   },
   {
    "company_name": "GLACIER BANCORP, INC.",
@@ -10615,6 +10885,16 @@
    "price_per_share": 1.54,
    "transaction_date": "2026-08-21",
    "total_value": 77000.0
+  },
+  {
+   "company_name": "Gevo, Inc.",
+   "ticker": "GEVO",
+   "insider_name": "Werpy Todd Allen",
+   "insider_title": "Director",
+   "shares": 75000.0,
+   "price_per_share": 1.4996,
+   "transaction_date": "2026-12-11",
+   "total_value": 112470.0
   },
   {
    "company_name": "GLOBALFOUNDRIES Inc.",
@@ -10915,6 +11195,16 @@
    "price_per_share": 41.2,
    "transaction_date": "2026-12-02",
    "total_value": 122776.0
+  },
+  {
+   "company_name": "GLOBAL PARTNERS LP",
+   "ticker": "GLP",
+   "insider_name": "Global GP LLC",
+   "insider_title": "Insider",
+   "shares": 2500.0,
+   "price_per_share": 39.69,
+   "transaction_date": "2026-12-10",
+   "total_value": 99225.0
   },
   {
    "company_name": "Gaming & Leisure Properties, Inc.",
@@ -14307,6 +14597,36 @@
    "total_value": 70604.16
   },
   {
+   "company_name": "LEE ENTERPRISES, Inc",
+   "ticker": "LEE",
+   "insider_name": "Hoffmann David Henry",
+   "insider_title": "Director",
+   "shares": 11536.0,
+   "price_per_share": 7.61,
+   "transaction_date": "2026-12-09",
+   "total_value": 87788.96
+  },
+  {
+   "company_name": "LEE ENTERPRISES, Inc",
+   "ticker": "LEE",
+   "insider_name": "Hoffmann David Henry",
+   "insider_title": "Director",
+   "shares": 11536.0,
+   "price_per_share": 7.55,
+   "transaction_date": "2026-12-10",
+   "total_value": 87096.8
+  },
+  {
+   "company_name": "LEE ENTERPRISES, Inc",
+   "ticker": "LEE",
+   "insider_name": "Hoffmann David Henry",
+   "insider_title": "Director",
+   "shares": 11536.0,
+   "price_per_share": 7.44,
+   "transaction_date": "2026-12-11",
+   "total_value": 85827.84
+  },
+  {
    "company_name": "Legend Biotech Corp",
    "ticker": "LEGN",
    "insider_name": "Salovey Peter",
@@ -14335,6 +14655,16 @@
    "price_per_share": 8.16,
    "transaction_date": "2026-11-17",
    "total_value": 163200.0
+  },
+  {
+   "company_name": "LifeMD, Inc.",
+   "ticker": "LFMD",
+   "insider_name": "FEBBO WILLIAM J",
+   "insider_title": "Director",
+   "shares": 69443.0,
+   "price_per_share": 1.4468,
+   "transaction_date": "2026-12-11",
+   "total_value": 100470.13
   },
   {
    "company_name": "Chicago Atlantic BDC, Inc.",
@@ -14497,6 +14827,16 @@
    "total_value": 117176.57
   },
   {
+   "company_name": "LAKELAND FINANCIAL CORP",
+   "ticker": "LKFN",
+   "insider_name": "WELCH M SCOTT",
+   "insider_title": "Director",
+   "shares": 10000.0,
+   "price_per_share": 54.2897,
+   "transaction_date": "2026-12-11",
+   "total_value": 542897.0
+  },
+  {
    "company_name": "LKQ CORP",
    "ticker": "LKQ",
    "insider_name": "CLARKE ANDREW C",
@@ -14595,6 +14935,46 @@
    "price_per_share": 3.4765,
    "transaction_date": "2026-10-02",
    "total_value": 52147.5
+  },
+  {
+   "company_name": "BrasilAgro - Brazilian Agricultural Real Estate Co",
+   "ticker": "LND",
+   "insider_name": "Elsztain Alejandro Gustavo",
+   "insider_title": "Director",
+   "shares": 18800.0,
+   "price_per_share": 2.6744,
+   "transaction_date": "2026-12-11",
+   "total_value": 50278.72
+  },
+  {
+   "company_name": "ContextLogic Holdings Inc.",
+   "ticker": "LOGC",
+   "insider_name": "LEVY PAUL S",
+   "insider_title": "Director",
+   "shares": 9629.0,
+   "price_per_share": 14.2329,
+   "transaction_date": "2026-12-10",
+   "total_value": 137048.59
+  },
+  {
+   "company_name": "ContextLogic Holdings Inc.",
+   "ticker": "LOGC",
+   "insider_name": "Ward Mark Joseph",
+   "insider_title": "President",
+   "shares": 17500.0,
+   "price_per_share": 14.9567,
+   "transaction_date": "2026-12-11",
+   "total_value": 261742.25
+  },
+  {
+   "company_name": "ContextLogic Holdings Inc.",
+   "ticker": "LOGC",
+   "insider_name": "LEVY PAUL S",
+   "insider_title": "Director",
+   "shares": 128598.0,
+   "price_per_share": 14.6859,
+   "transaction_date": "2026-12-11",
+   "total_value": 1888577.37
   },
   {
    "company_name": "Loop Industries, Inc.",
@@ -14857,6 +15237,26 @@
    "total_value": 4638309.62
   },
   {
+   "company_name": "Stride, Inc.",
+   "ticker": "LRN",
+   "insider_name": "Shepherd Brian A.",
+   "insider_title": "Director",
+   "shares": 6000.0,
+   "price_per_share": 82.2,
+   "transaction_date": "2026-12-10",
+   "total_value": 493200.0
+  },
+  {
+   "company_name": "Stride, Inc.",
+   "ticker": "LRN",
+   "insider_name": "Shepherd Brian A.",
+   "insider_title": "Director",
+   "shares": 1500.0,
+   "price_per_share": 80.9,
+   "transaction_date": "2026-12-10",
+   "total_value": 121350.0
+  },
+  {
    "company_name": "LESAKA TECHNOLOGIES INC",
    "ticker": "LSAK",
    "insider_name": "Mazanderani Ali",
@@ -15007,6 +15407,26 @@
    "total_value": 50520.0
   },
   {
+   "company_name": "LexinFintech Holdings Ltd.",
+   "ticker": "LX",
+   "insider_name": "Xiao Wenjie",
+   "insider_title": "Chief Executive Officer",
+   "shares": 98505.0,
+   "price_per_share": 0.713,
+   "transaction_date": "2026-12-10",
+   "total_value": 70234.07
+  },
+  {
+   "company_name": "LexinFintech Holdings Ltd.",
+   "ticker": "LX",
+   "insider_name": "Xiao Wenjie",
+   "insider_title": "Chief Executive Officer",
+   "shares": 161905.0,
+   "price_per_share": 0.787,
+   "transaction_date": "2026-12-11",
+   "total_value": 127419.24
+  },
+  {
    "company_name": "MID AMERICA APARTMENT COMMUNITIES INC.",
    "ticker": "MAA",
    "insider_name": "Hill Adrian",
@@ -15015,6 +15435,16 @@
    "price_per_share": 118.35,
    "transaction_date": "2026-10-30",
    "total_value": 99887.4
+  },
+  {
+   "company_name": "MID AMERICA APARTMENT COMMUNITIES INC.",
+   "ticker": "MAA",
+   "insider_name": "McGrath Sheila K.",
+   "insider_title": "Director",
+   "shares": 450.0,
+   "price_per_share": 116.31,
+   "transaction_date": "2026-12-11",
+   "total_value": 52339.5
   },
   {
    "company_name": "MAIA Biotechnology, Inc.",
@@ -15145,6 +15575,16 @@
    "price_per_share": 8.46,
    "transaction_date": "2026-08-06",
    "total_value": 100174.86
+  },
+  {
+   "company_name": "Metropolitan Bank Holding Corp.",
+   "ticker": "MCB",
+   "insider_name": "Wolf George J Jr",
+   "insider_title": "Director",
+   "shares": 2000.0,
+   "price_per_share": 82.1915,
+   "transaction_date": "2026-12-11",
+   "total_value": 164383.0
   },
   {
    "company_name": "MasterCraft Boat Holdings, Inc.",
@@ -15917,6 +16357,26 @@
    "total_value": 115066.3
   },
   {
+   "company_name": "Matador Resources Co",
+   "ticker": "MTDR",
+   "insider_name": "Foran Joseph Wm",
+   "insider_title": "Chairman and CEO",
+   "shares": 2500.0,
+   "price_per_share": 47.28,
+   "transaction_date": "2026-12-10",
+   "total_value": 118200.0
+  },
+  {
+   "company_name": "Matador Resources Co",
+   "ticker": "MTDR",
+   "insider_name": "Foran Joseph Wm",
+   "insider_title": "Chairman and CEO",
+   "shares": 12000.0,
+   "price_per_share": 43.62,
+   "transaction_date": "2026-12-11",
+   "total_value": 523440.0
+  },
+  {
    "company_name": "Metallus Inc.",
    "ticker": "MTUS",
    "insider_name": "RICE RONALD A",
@@ -16187,6 +16647,26 @@
    "total_value": 2500000.0
   },
   {
+   "company_name": "Terra Innovatum Global N.V.",
+   "ticker": "NKLR",
+   "insider_name": "Petruzzi Alessandro",
+   "insider_title": "Chief Executive Officer",
+   "shares": 133216.0,
+   "price_per_share": 1.1406,
+   "transaction_date": "2026-12-09",
+   "total_value": 151946.17
+  },
+  {
+   "company_name": "Terra Innovatum Global N.V.",
+   "ticker": "NKLR",
+   "insider_name": "Petruzzi Alessandro",
+   "insider_title": "Chief Executive Officer",
+   "shares": 474784.0,
+   "price_per_share": 1.2398,
+   "transaction_date": "2026-12-10",
+   "total_value": 588637.2
+  },
+  {
    "company_name": "ANNALY CAPITAL MANAGEMENT INC",
    "ticker": "NLY",
    "insider_name": "Wede Scott",
@@ -16275,6 +16755,16 @@
    "price_per_share": 79.1604,
    "transaction_date": "2026-08-12",
    "total_value": 84068.34
+  },
+  {
+   "company_name": "Navios Maritime Partners L.P.",
+   "ticker": "NMM",
+   "insider_name": "Frangou Angeliki",
+   "insider_title": "See Remarks",
+   "shares": 17082.0,
+   "price_per_share": 86.7162,
+   "transaction_date": "2026-12-10",
+   "total_value": 1481286.13
   },
   {
    "company_name": "NEUROONE MEDICAL TECHNOLOGIES Corp",
@@ -16597,6 +17087,16 @@
    "total_value": 376929.0
   },
   {
+   "company_name": "Bank of N.T. Butterfield & Son Ltd",
+   "ticker": "NTB",
+   "insider_name": "Lynch Mark T",
+   "insider_title": "Director",
+   "shares": 3000.0,
+   "price_per_share": 52.1,
+   "transaction_date": "2026-12-10",
+   "total_value": 156300.0
+  },
+  {
    "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
    "ticker": "NTHI",
    "insider_name": "CHEN THOMAS C",
@@ -16707,6 +17207,16 @@
    "total_value": 106608.37
   },
   {
+   "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+   "ticker": "NTHI",
+   "insider_name": "Heshmatpour Amir F",
+   "insider_title": "CEO, President",
+   "shares": 52000.0,
+   "price_per_share": 2.78,
+   "transaction_date": "2026-12-10",
+   "total_value": 144560.0
+  },
+  {
    "company_name": "NextTrip, Inc.",
    "ticker": "NTRP",
    "insider_name": "Kaplan Andrew Jay",
@@ -16755,6 +17265,16 @@
    "price_per_share": 113.145,
    "transaction_date": "2026-11-09",
    "total_value": 339435.0
+  },
+  {
+   "company_name": "NORWOOD FINANCIAL CORP",
+   "ticker": "NWFL",
+   "insider_name": "Carroll Joseph W",
+   "insider_title": "Director",
+   "shares": 2537.0,
+   "price_per_share": 31.9,
+   "transaction_date": "2026-12-11",
+   "total_value": 80930.3
   },
   {
    "company_name": "NEW PEOPLES BANKSHARES INC",
@@ -17195,6 +17715,26 @@
    "price_per_share": 10.191,
    "transaction_date": "2026-11-20",
    "total_value": 149593.69
+  },
+  {
+   "company_name": "ONCOLYTICS BIOTECH INC",
+   "ticker": "ONCY",
+   "insider_name": "Kelly Jared",
+   "insider_title": "Chief Executive Officer",
+   "shares": 235000.0,
+   "price_per_share": 0.22,
+   "transaction_date": "2026-12-11",
+   "total_value": 51700.0
+  },
+  {
+   "company_name": "OneWater Marine Inc.",
+   "ticker": "ONEW",
+   "insider_name": "Singleton Philip Austin Jr.",
+   "insider_title": "Executive Chairman",
+   "shares": 10887.0,
+   "price_per_share": 8.28,
+   "transaction_date": "2026-12-10",
+   "total_value": 90144.36
   },
   {
    "company_name": "OneMedNet Corp",
@@ -18687,6 +19227,16 @@
    "total_value": 148180.0
   },
   {
+   "company_name": "PENNANTPARK INVESTMENT CORP",
+   "ticker": "PNNT",
+   "insider_name": "PENN ARTHUR H",
+   "insider_title": "Chairman",
+   "shares": 40000.0,
+   "price_per_share": 2.8986,
+   "transaction_date": "2026-12-09",
+   "total_value": 115944.0
+  },
+  {
    "company_name": "PodcastOne, Inc.",
    "ticker": "PODC",
    "insider_name": "MERRIMAN D JONATHAN",
@@ -19137,6 +19687,26 @@
    "total_value": 138136.0
   },
   {
+   "company_name": "QCR HOLDINGS INC",
+   "ticker": "QCRH",
+   "insider_name": "Griesemer John F",
+   "insider_title": "Director",
+   "shares": 900.0,
+   "price_per_share": 91.065,
+   "transaction_date": "2026-12-09",
+   "total_value": 81958.5
+  },
+  {
+   "company_name": "QCR HOLDINGS INC",
+   "ticker": "QCRH",
+   "insider_name": "Griesemer John F",
+   "insider_title": "Director",
+   "shares": 1000.0,
+   "price_per_share": 89.95,
+   "transaction_date": "2026-12-10",
+   "total_value": 89950.0
+  },
+  {
    "company_name": "Quoin Pharmaceuticals, Ltd.",
    "ticker": "QNRX",
    "insider_name": "Carter Denise P.",
@@ -19155,6 +19725,16 @@
    "price_per_share": 4.88,
    "transaction_date": "2026-08-31",
    "total_value": 99991.2
+  },
+  {
+   "company_name": "Quantum-Si Inc",
+   "ticker": "QSI",
+   "insider_name": "Kummeth Charles R.",
+   "insider_title": "Director",
+   "shares": 962158.0,
+   "price_per_share": 0.982,
+   "transaction_date": "2026-12-11",
+   "total_value": 944839.16
   },
   {
    "company_name": "QTREX Quantum Ltd.",
@@ -19847,6 +20427,16 @@
    "total_value": 94639.62
   },
   {
+   "company_name": "RED RIVER BANCSHARES INC",
+   "ticker": "RRBI",
+   "insider_name": "Crowell Michael D.",
+   "insider_title": "Director",
+   "shares": 1000.0,
+   "price_per_share": 95.31,
+   "transaction_date": "2026-12-09",
+   "total_value": 95310.0
+  },
+  {
    "company_name": "Rush Street Interactive, Inc.",
    "ticker": "RSI",
    "insider_name": "Winter Thomas",
@@ -20247,6 +20837,16 @@
    "total_value": 65600.0
   },
   {
+   "company_name": "STIFEL FINANCIAL CORP",
+   "ticker": "SF",
+   "insider_name": "KRUSZEWSKI RONALD J",
+   "insider_title": "Chief Executive Officer",
+   "shares": 16000.0,
+   "price_per_share": 62.5,
+   "transaction_date": "2026-12-11",
+   "total_value": 1000000.0
+  },
+  {
    "company_name": "Fang Holdings Ltd",
    "ticker": "SFUNY",
    "insider_name": "Mo Tianquan",
@@ -20445,6 +21045,26 @@
    "price_per_share": 6.6481,
    "transaction_date": "2026-11-24",
    "total_value": 100120.39
+  },
+  {
+   "company_name": "Skydance Corp",
+   "ticker": "SKYD",
+   "insider_name": "Cardinale Gerald J.",
+   "insider_title": "Director",
+   "shares": 1702189.0,
+   "price_per_share": 6.4623,
+   "transaction_date": "2026-12-09",
+   "total_value": 11000055.97
+  },
+  {
+   "company_name": "Skydance Corp",
+   "ticker": "SKYD",
+   "insider_name": "Cardinale Gerald J.",
+   "insider_title": "Director",
+   "shares": 597887.0,
+   "price_per_share": 6.9605,
+   "transaction_date": "2026-12-10",
+   "total_value": 4161592.46
   },
   {
    "company_name": "Sky Harbour Group Corp",
@@ -21185,6 +21805,26 @@
    "price_per_share": 5.77,
    "transaction_date": "2026-09-28",
    "total_value": 51930.0
+  },
+  {
+   "company_name": "Symbotic Inc.",
+   "ticker": "SYM",
+   "insider_name": "PAGLIUCA STEPHEN G",
+   "insider_title": "Director",
+   "shares": 68252.0,
+   "price_per_share": 31.7579,
+   "transaction_date": "2026-12-11",
+   "total_value": 2167540.19
+  },
+  {
+   "company_name": "Symbotic Inc.",
+   "ticker": "SYM",
+   "insider_name": "PAGLIUCA STEPHEN G",
+   "insider_title": "Director",
+   "shares": 31748.0,
+   "price_per_share": 32.4087,
+   "transaction_date": "2026-12-11",
+   "total_value": 1028911.41
   },
   {
    "company_name": "SYSCO CORP",
@@ -21967,6 +22607,136 @@
    "total_value": 225555.84
   },
   {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 1255.0,
+   "price_per_share": 133.7937,
+   "transaction_date": "2026-12-10",
+   "total_value": 167911.09
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 700.0,
+   "price_per_share": 128.3543,
+   "transaction_date": "2026-12-10",
+   "total_value": 89848.01
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 1700.0,
+   "price_per_share": 127.3765,
+   "transaction_date": "2026-12-10",
+   "total_value": 216540.05
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 3941.0,
+   "price_per_share": 130.8573,
+   "transaction_date": "2026-12-10",
+   "total_value": 515708.62
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 400.0,
+   "price_per_share": 129.49,
+   "transaction_date": "2026-12-10",
+   "total_value": 51796.0
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 3300.0,
+   "price_per_share": 132.6561,
+   "transaction_date": "2026-12-10",
+   "total_value": 437765.13
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 2104.0,
+   "price_per_share": 131.4164,
+   "transaction_date": "2026-12-10",
+   "total_value": 276500.11
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 899.0,
+   "price_per_share": 123.698,
+   "transaction_date": "2026-12-11",
+   "total_value": 111204.5
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 4718.0,
+   "price_per_share": 127.0434,
+   "transaction_date": "2026-12-11",
+   "total_value": 599390.76
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 3313.0,
+   "price_per_share": 125.2187,
+   "transaction_date": "2026-12-11",
+   "total_value": 414849.55
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 3269.0,
+   "price_per_share": 126.2453,
+   "transaction_date": "2026-12-11",
+   "total_value": 412695.89
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 600.0,
+   "price_per_share": 128.027,
+   "transaction_date": "2026-12-11",
+   "total_value": 76816.2
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 601.0,
+   "price_per_share": 122.5238,
+   "transaction_date": "2026-12-11",
+   "total_value": 73636.8
+  },
+  {
    "company_name": "TELA Bio, Inc.",
    "ticker": "TELA",
    "insider_name": "Capper Joseph H",
@@ -21995,6 +22765,16 @@
    "price_per_share": 42.6983,
    "transaction_date": "2026-11-20",
    "total_value": 853966.0
+  },
+  {
+   "company_name": "TSAKOS ENERGY NAVIGATION LTD",
+   "ticker": "TEN",
+   "insider_name": "TSAKOS NIKOLAOS",
+   "insider_title": "Chief Executive Officer",
+   "shares": 1531.0,
+   "price_per_share": 47.95,
+   "transaction_date": "2026-12-09",
+   "total_value": 73411.45
   },
   {
    "company_name": "TENAX THERAPEUTICS, INC.",
@@ -22045,6 +22825,16 @@
    "price_per_share": 5.44,
    "transaction_date": "2026-11-20",
    "total_value": 54400.0
+  },
+  {
+   "company_name": "TREDEGAR CORP",
+   "ticker": "TG",
+   "insider_name": "PRATT GREGORY A",
+   "insider_title": "Director",
+   "shares": 20000.0,
+   "price_per_share": 5.44,
+   "transaction_date": "2026-12-07",
+   "total_value": 108800.0
   },
   {
    "company_name": "Target Hospitality Corp.",
@@ -22185,6 +22975,16 @@
    "price_per_share": 25.0,
    "transaction_date": "2026-11-19",
    "total_value": 150000.0
+  },
+  {
+   "company_name": "TEAM INC",
+   "ticker": "TISI",
+   "insider_name": "Roeder Clinton William",
+   "insider_title": "Chief Financial Officer",
+   "shares": 9438.0,
+   "price_per_share": 25.95,
+   "transaction_date": "2026-12-09",
+   "total_value": 244916.1
   },
   {
    "company_name": "TJX COMPANIES INC /DE/",
@@ -22907,6 +23707,46 @@
    "total_value": 53273.4
   },
   {
+   "company_name": "UNITED COMMUNITY BANKS INC",
+   "ticker": "UCB",
+   "insider_name": "Davis Sally Pope",
+   "insider_title": "Director",
+   "shares": 1600.0,
+   "price_per_share": 31.9281,
+   "transaction_date": "2026-12-11",
+   "total_value": 51084.96
+  },
+  {
+   "company_name": "URANIUM ENERGY CORP",
+   "ticker": "UEC",
+   "insider_name": "Adnani Amir",
+   "insider_title": "President and CEO",
+   "shares": 25000.0,
+   "price_per_share": 5.0,
+   "transaction_date": "2026-12-11",
+   "total_value": 125000.0
+  },
+  {
+   "company_name": "URANIUM ENERGY CORP",
+   "ticker": "UEC",
+   "insider_name": "MELBYE SCOTT",
+   "insider_title": "EXECUTIVE VICE PRESIDENT",
+   "shares": 14500.0,
+   "price_per_share": 5.19,
+   "transaction_date": "2026-12-11",
+   "total_value": 75255.0
+  },
+  {
+   "company_name": "URANIUM ENERGY CORP",
+   "ticker": "UEC",
+   "insider_name": "Man Josephine",
+   "insider_title": "Chief Financial Officer",
+   "shares": 10000.0,
+   "price_per_share": 5.2,
+   "transaction_date": "2026-12-11",
+   "total_value": 52000.0
+  },
+  {
    "company_name": "UNITED FIRE GROUP INC",
    "ticker": "UFCS",
    "insider_name": "MILLIGAN GEORGE D",
@@ -23097,6 +23937,16 @@
    "total_value": 950988.0
   },
   {
+   "company_name": "Upstart Holdings, Inc.",
+   "ticker": "UPST",
+   "insider_name": "Bernard Peter J",
+   "insider_title": "Director",
+   "shares": 10000.0,
+   "price_per_share": 16.468,
+   "transaction_date": "2026-12-10",
+   "total_value": 164680.0
+  },
+  {
    "company_name": "UR-ENERGY INC",
    "ticker": "URG",
    "insider_name": "Walle Jade",
@@ -23195,6 +24045,16 @@
    "price_per_share": 6.6412,
    "transaction_date": "2026-11-18",
    "total_value": 664120.0
+  },
+  {
+   "company_name": "USCB FINANCIAL HOLDINGS, INC.",
+   "ticker": "USCB",
+   "insider_name": "RODRIGUEZ RAMON A",
+   "insider_title": "Director",
+   "shares": 3000.0,
+   "price_per_share": 18.19,
+   "transaction_date": "2026-12-09",
+   "total_value": 54570.0
   },
   {
    "company_name": "United Maritime Corp",
@@ -23455,6 +24315,16 @@
    "price_per_share": 1.36,
    "transaction_date": "2026-12-03",
    "total_value": 216849.28
+  },
+  {
+   "company_name": "Vivani Medical, Inc.",
+   "ticker": "VANI",
+   "insider_name": "Williams Gregg",
+   "insider_title": "Director",
+   "shares": 38893.0,
+   "price_per_share": 1.45,
+   "transaction_date": "2026-12-10",
+   "total_value": 56394.85
   },
   {
    "company_name": "VCI Global Ltd",
@@ -23785,6 +24655,16 @@
    "price_per_share": 22.8531,
    "transaction_date": "2026-12-02",
    "total_value": 64605.71
+  },
+  {
+   "company_name": "Vylor Inc.",
+   "ticker": "VYLR",
+   "insider_name": "Kalathur Rajesh",
+   "insider_title": "Director",
+   "shares": 7242.0,
+   "price_per_share": 69.3652,
+   "transaction_date": "2026-12-10",
+   "total_value": 502342.78
   },
   {
    "company_name": "Waldencast plc",
@@ -24207,6 +25087,16 @@
    "total_value": 356340.6
   },
   {
+   "company_name": "YPF SOCIEDAD ANONIMA",
+   "ticker": "YPF",
+   "insider_name": "Marin Horacio Daniel",
+   "insider_title": "Board Chairman and CEO",
+   "shares": 25950.0,
+   "price_per_share": 3.5,
+   "transaction_date": "2026-12-09",
+   "total_value": 90825.0
+  },
+  {
    "company_name": "Yatsen Holding Ltd",
    "ticker": "YSG",
    "insider_name": "Yang Donghao",
@@ -24215,6 +25105,26 @@
    "price_per_share": 0.1057,
    "transaction_date": "2026-11-30",
    "total_value": 60671.8
+  },
+  {
+   "company_name": "Yatsen Holding Ltd",
+   "ticker": "YSG",
+   "insider_name": "Yang Donghao",
+   "insider_title": "Chief Financial Officer",
+   "shares": 615660.0,
+   "price_per_share": 0.1242,
+   "transaction_date": "2026-12-09",
+   "total_value": 76464.97
+  },
+  {
+   "company_name": "Yatsen Holding Ltd",
+   "ticker": "YSG",
+   "insider_name": "Yang Donghao",
+   "insider_title": "Chief Financial Officer",
+   "shares": 615660.0,
+   "price_per_share": 0.1247,
+   "transaction_date": "2026-12-10",
+   "total_value": 76772.8
   },
   {
    "company_name": "Yum China Holdings, Inc.",
