@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:10:04+00:00",
+ "generated_at": "2026-12-25T17:54:26+00:00",
  "defaults": {
   "min_purchase_value": 50000,
   "min_cluster_size": 2,
@@ -2227,6 +2227,86 @@
    "total_value": 97200.0
   },
   {
+   "company_name": "AMERICAN PUBLIC EDUCATION INC",
+   "ticker": "APEI",
+   "insider_name": "325 CAPITAL LLC",
+   "insider_title": "Insider",
+   "shares": 47763.0,
+   "price_per_share": 40.88,
+   "transaction_date": "2026-11-17",
+   "total_value": 1952551.44
+  },
+  {
+   "company_name": "AMERICAN PUBLIC EDUCATION INC",
+   "ticker": "APEI",
+   "insider_name": "325 CAPITAL LLC",
+   "insider_title": "Insider",
+   "shares": 9046.0,
+   "price_per_share": 40.88,
+   "transaction_date": "2026-11-17",
+   "total_value": 369800.48
+  },
+  {
+   "company_name": "AMERICAN PUBLIC EDUCATION INC",
+   "ticker": "APEI",
+   "insider_name": "325 CAPITAL LLC",
+   "insider_title": "Insider",
+   "shares": 7252.0,
+   "price_per_share": 42.41,
+   "transaction_date": "2026-11-18",
+   "total_value": 307557.32
+  },
+  {
+   "company_name": "AMERICAN PUBLIC EDUCATION INC",
+   "ticker": "APEI",
+   "insider_name": "325 CAPITAL LLC",
+   "insider_title": "Insider",
+   "shares": 1374.0,
+   "price_per_share": 42.41,
+   "transaction_date": "2026-11-18",
+   "total_value": 58271.34
+  },
+  {
+   "company_name": "AMERICAN PUBLIC EDUCATION INC",
+   "ticker": "APEI",
+   "insider_name": "325 CAPITAL LLC",
+   "insider_title": "Insider",
+   "shares": 11493.0,
+   "price_per_share": 41.2,
+   "transaction_date": "2026-11-19",
+   "total_value": 473511.6
+  },
+  {
+   "company_name": "AMERICAN PUBLIC EDUCATION INC",
+   "ticker": "APEI",
+   "insider_name": "325 CAPITAL LLC",
+   "insider_title": "Insider",
+   "shares": 2177.0,
+   "price_per_share": 41.2,
+   "transaction_date": "2026-11-19",
+   "total_value": 89692.4
+  },
+  {
+   "company_name": "AMERICAN PUBLIC EDUCATION INC",
+   "ticker": "APEI",
+   "insider_name": "325 CAPITAL LLC",
+   "insider_title": "Insider",
+   "shares": 66937.0,
+   "price_per_share": 40.52,
+   "transaction_date": "2026-11-20",
+   "total_value": 2712287.24
+  },
+  {
+   "company_name": "AMERICAN PUBLIC EDUCATION INC",
+   "ticker": "APEI",
+   "insider_name": "325 CAPITAL LLC",
+   "insider_title": "Insider",
+   "shares": 12678.0,
+   "price_per_share": 40.52,
+   "transaction_date": "2026-11-20",
+   "total_value": 513712.56
+  },
+  {
    "company_name": "American Picture House Corp",
    "ticker": "APHP",
    "insider_name": "Battles Timothy Southgate",
@@ -2355,6 +2435,16 @@
    "price_per_share": 3.7592,
    "transaction_date": "2026-12-21",
    "total_value": 74781.77
+  },
+  {
+   "company_name": "Agora, Inc.",
+   "ticker": "API",
+   "insider_name": "Zhao Bin",
+   "insider_title": "Chief Executive Officer",
+   "shares": 13822.0,
+   "price_per_share": 3.9914,
+   "transaction_date": "2026-12-22",
+   "total_value": 55169.13
   },
   {
    "company_name": "Applied Digital Corp.",
@@ -5327,6 +5417,36 @@
    "total_value": 1226956.5
   },
   {
+   "company_name": "Bluerock Private Real Estate Fund",
+   "ticker": "BPRE",
+   "insider_name": "KAMFAR RAMIN",
+   "insider_title": "Director",
+   "shares": 75000.0,
+   "price_per_share": 11.5447,
+   "transaction_date": "2026-12-21",
+   "total_value": 865852.5
+  },
+  {
+   "company_name": "Bluerock Private Real Estate Fund",
+   "ticker": "BPRE",
+   "insider_name": "KAMFAR RAMIN",
+   "insider_title": "Director",
+   "shares": 75000.0,
+   "price_per_share": 11.5869,
+   "transaction_date": "2026-12-22",
+   "total_value": 869017.5
+  },
+  {
+   "company_name": "Bluerock Private Real Estate Fund",
+   "ticker": "BPRE",
+   "insider_name": "KAMFAR RAMIN",
+   "insider_title": "Director",
+   "shares": 65000.0,
+   "price_per_share": 11.5067,
+   "transaction_date": "2026-12-23",
+   "total_value": 747935.5
+  },
+  {
    "company_name": "Princeton Bancorp, Inc.",
    "ticker": "BPRN",
    "insider_name": "TUCHMAN MARTIN",
@@ -8287,6 +8407,16 @@
    "total_value": 1108000.0
   },
   {
+   "company_name": "DarkIris Inc.",
+   "ticker": "DKI",
+   "insider_name": "Hong Zhifang",
+   "insider_title": "CEO",
+   "shares": 420000.0,
+   "price_per_share": 1.2,
+   "transaction_date": "2026-11-25",
+   "total_value": 504000.0
+  },
+  {
    "company_name": "Delek Logistics Partners, LP",
    "ticker": "DKL",
    "insider_name": "Yemin Ezra Uzi",
@@ -9617,6 +9747,26 @@
    "total_value": 180364.05
   },
   {
+   "company_name": "Energy Services of America CORP",
+   "ticker": "ESOA",
+   "insider_name": "REYNOLDS DOUGLAS V",
+   "insider_title": "President",
+   "shares": 10800.0,
+   "price_per_share": 8.17,
+   "transaction_date": "2026-12-18",
+   "total_value": 88236.0
+  },
+  {
+   "company_name": "Energy Services of America CORP",
+   "ticker": "ESOA",
+   "insider_name": "REYNOLDS MARSHALL T",
+   "insider_title": "Director",
+   "shares": 100000.0,
+   "price_per_share": 8.65,
+   "transaction_date": "2026-12-21",
+   "total_value": 865000.0
+  },
+  {
    "company_name": "Energy Transfer LP",
    "ticker": "ET",
    "insider_name": "Perry James Richard",
@@ -10195,6 +10345,16 @@
    "price_per_share": 0.0532,
    "transaction_date": "2026-12-17",
    "total_value": 50570.32
+  },
+  {
+   "company_name": "FibroBiologics, Inc.",
+   "ticker": "FBLG",
+   "insider_name": "Lewis Jon Slade",
+   "insider_title": "Director",
+   "shares": 2851711.0,
+   "price_per_share": 0.0553,
+   "transaction_date": "2026-12-17",
+   "total_value": 157699.62
   },
   {
    "company_name": "Franklin BSP Realty Trust, Inc.",
@@ -11587,6 +11747,26 @@
    "total_value": 1705623.5
   },
   {
+   "company_name": "GOLAR LNG LTD",
+   "ticker": "GLNG",
+   "insider_name": "Troim Tor Olav",
+   "insider_title": "Director",
+   "shares": 100000.0,
+   "price_per_share": 45.22,
+   "transaction_date": "2026-12-22",
+   "total_value": 4522000.0
+  },
+  {
+   "company_name": "GOLAR LNG LTD",
+   "ticker": "GLNG",
+   "insider_name": "Staubo Karl Fredrik",
+   "insider_title": "Chief Executive Officer",
+   "shares": 15000.0,
+   "price_per_share": 45.0,
+   "transaction_date": "2026-12-22",
+   "total_value": 675000.0
+  },
+  {
    "company_name": "Gloo Holdings, Inc.",
    "ticker": "GLOO",
    "insider_name": "GELSINGER PATRICK P",
@@ -11827,6 +12007,16 @@
    "total_value": 93635.08
   },
   {
+   "company_name": "GLOBAL PARTNERS LP",
+   "ticker": "GLP",
+   "insider_name": "Global GP LLC",
+   "insider_title": "Insider",
+   "shares": 2416.0,
+   "price_per_share": 43.68,
+   "transaction_date": "2026-12-22",
+   "total_value": 105530.88
+  },
+  {
    "company_name": "Gaming & Leisure Properties, Inc.",
    "ticker": "GLPI",
    "insider_name": "SHANKS EARL C",
@@ -11855,6 +12045,16 @@
    "price_per_share": 15.42,
    "transaction_date": "2026-08-10",
    "total_value": 92520.0
+  },
+  {
+   "company_name": "Greenwich LifeSciences, Inc.",
+   "ticker": "GLSI",
+   "insider_name": "Hallock Kenneth",
+   "insider_title": "CEO and CFO",
+   "shares": 62305.0,
+   "price_per_share": 16.05,
+   "transaction_date": "2026-12-21",
+   "total_value": 999995.25
   },
   {
    "company_name": "Galaxy Digital Inc.",
@@ -13835,6 +14035,16 @@
    "price_per_share": 0.519,
    "transaction_date": "2026-09-01",
    "total_value": 128712.0
+  },
+  {
+   "company_name": "Jushi Holdings Inc.",
+   "ticker": "JUSH",
+   "insider_name": "Cacioppo James",
+   "insider_title": "Chief Executive Officer",
+   "shares": 500000.0,
+   "price_per_share": 0.246,
+   "transaction_date": "2026-12-23",
+   "total_value": 123000.0
   },
   {
    "company_name": "Kayne Anderson BDC, Inc.",
@@ -18527,6 +18737,16 @@
    "total_value": 99930.5
   },
   {
+   "company_name": "NexPoint Residential Trust, Inc.",
+   "ticker": "NXRT",
+   "insider_name": "DONDERO JAMES D",
+   "insider_title": "President",
+   "shares": 18411.0,
+   "price_per_share": 14.67,
+   "transaction_date": "2026-12-17",
+   "total_value": 270089.37
+  },
+  {
    "company_name": "Nayax Ltd.",
    "ticker": "NYAX",
    "insider_name": "Ben-Avi David",
@@ -20227,6 +20447,16 @@
    "total_value": 1250001.0
   },
   {
+   "company_name": "PIMCO MUNICIPAL INCOME FUND II",
+   "ticker": "PML",
+   "insider_name": "HAMMER DAVID S",
+   "insider_title": "Insider",
+   "shares": 50000.0,
+   "price_per_share": 6.425,
+   "transaction_date": "2026-12-21",
+   "total_value": 321250.0
+  },
+  {
    "company_name": "ProMIS Neurosciences Inc.",
    "ticker": "PMN",
    "insider_name": "Williams Eugene",
@@ -20645,6 +20875,46 @@
    "price_per_share": 69.52,
    "transaction_date": "2026-11-02",
    "total_value": 52140.0
+  },
+  {
+   "company_name": "Prelude Therapeutics Inc",
+   "ticker": "PRLD",
+   "insider_name": "Bonita David P",
+   "insider_title": "Director",
+   "shares": 750000.0,
+   "price_per_share": 4.0,
+   "transaction_date": "2026-12-21",
+   "total_value": 3000000.0
+  },
+  {
+   "company_name": "Prelude Therapeutics Inc",
+   "ticker": "PRLD",
+   "insider_name": "Bonita David P",
+   "insider_title": "Director",
+   "shares": 1250000.0,
+   "price_per_share": 4.0,
+   "transaction_date": "2026-12-21",
+   "total_value": 5000000.0
+  },
+  {
+   "company_name": "Prelude Therapeutics Inc",
+   "ticker": "PRLD",
+   "insider_name": "ORBIMED ADVISORS LLC",
+   "insider_title": "Director",
+   "shares": 750000.0,
+   "price_per_share": 4.0,
+   "transaction_date": "2026-12-21",
+   "total_value": 3000000.0
+  },
+  {
+   "company_name": "Prelude Therapeutics Inc",
+   "ticker": "PRLD",
+   "insider_name": "ORBIMED ADVISORS LLC",
+   "insider_title": "Director",
+   "shares": 1250000.0,
+   "price_per_share": 4.0,
+   "transaction_date": "2026-12-21",
+   "total_value": 5000000.0
   },
   {
    "company_name": "Primo Brands Corp",
@@ -21215,6 +21485,16 @@
    "price_per_share": 0.25,
    "transaction_date": "2026-10-28",
    "total_value": 425000.0
+  },
+  {
+   "company_name": "RedCloud Holdings plc",
+   "ticker": "RCT",
+   "insider_name": "Senn Nikolaus Beat",
+   "insider_title": "Director",
+   "shares": 113781.0,
+   "price_per_share": 3.5,
+   "transaction_date": "2026-12-10",
+   "total_value": 398233.5
   },
   {
    "company_name": "VIVOS INC",
@@ -24287,6 +24567,36 @@
    "total_value": 309289.44
   },
   {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 6406.0,
+   "price_per_share": 127.6463,
+   "transaction_date": "2026-12-22",
+   "total_value": 817702.2
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 6194.0,
+   "price_per_share": 128.4821,
+   "transaction_date": "2026-12-22",
+   "total_value": 795818.13
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 800.0,
+   "price_per_share": 129.4846,
+   "transaction_date": "2026-12-22",
+   "total_value": 103587.68
+  },
+  {
    "company_name": "TELA Bio, Inc.",
    "ticker": "TELA",
    "insider_name": "Capper Joseph H",
@@ -25065,6 +25375,26 @@
    "price_per_share": 60.57,
    "transaction_date": "2026-11-20",
    "total_value": 181710.0
+  },
+  {
+   "company_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "ticker": "TSM",
+   "insider_name": "Hsu Kuo-Chin",
+   "insider_title": "VP",
+   "shares": 300.0,
+   "price_per_share": 359.0,
+   "transaction_date": "2026-12-21",
+   "total_value": 107700.0
+  },
+  {
+   "company_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "ticker": "TSM",
+   "insider_name": "Yuan Lipen",
+   "insider_title": "VP",
+   "shares": 1000.0,
+   "price_per_share": 62.85,
+   "transaction_date": "2026-12-22",
+   "total_value": 62850.0
   },
   {
    "company_name": "TYSON FOODS, INC.",
@@ -26895,6 +27225,26 @@
    "price_per_share": 0.1236,
    "transaction_date": "2026-12-18",
    "total_value": 87340.7
+  },
+  {
+   "company_name": "Yatsen Holding Ltd",
+   "ticker": "YSG",
+   "insider_name": "Yang Donghao",
+   "insider_title": "Chief Financial Officer",
+   "shares": 706640.0,
+   "price_per_share": 0.1255,
+   "transaction_date": "2026-12-21",
+   "total_value": 88683.32
+  },
+  {
+   "company_name": "Yatsen Holding Ltd",
+   "ticker": "YSG",
+   "insider_name": "Yang Donghao",
+   "insider_title": "Chief Financial Officer",
+   "shares": 706640.0,
+   "price_per_share": 0.1248,
+   "transaction_date": "2026-12-22",
+   "total_value": 88188.67
   },
   {
    "company_name": "Yum China Holdings, Inc.",
