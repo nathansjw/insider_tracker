@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:36:57+00:00",
+ "generated_at": "2026-12-29T18:59:55+00:00",
  "defaults": {
   "min_purchase_value": 50000,
   "min_cluster_size": 2,
@@ -2447,6 +2447,26 @@
    "total_value": 55169.13
   },
   {
+   "company_name": "Agora, Inc.",
+   "ticker": "API",
+   "insider_name": "Zhao Bin",
+   "insider_title": "Chief Executive Officer",
+   "shares": 18484.0,
+   "price_per_share": 3.9625,
+   "transaction_date": "2026-12-24",
+   "total_value": 73242.85
+  },
+  {
+   "company_name": "Agora, Inc.",
+   "ticker": "API",
+   "insider_name": "Zhao Bin",
+   "insider_title": "Chief Executive Officer",
+   "shares": 14554.0,
+   "price_per_share": 3.9291,
+   "transaction_date": "2026-12-28",
+   "total_value": 57184.12
+  },
+  {
    "company_name": "Applied Digital Corp.",
    "ticker": "APLD",
    "insider_name": "Zhang Jason Gechen",
@@ -3521,10 +3541,70 @@
    "ticker": "BBCI",
    "insider_name": "LOO SEE YUEN",
    "insider_title": "Chief Executive Officer",
+   "shares": 19119.0,
+   "price_per_share": 4.09,
+   "transaction_date": "2026-12-17",
+   "total_value": 78196.71
+  },
+  {
+   "company_name": "Bradbury Capital Inc.",
+   "ticker": "BBCI",
+   "insider_name": "LOO SEE YUEN",
+   "insider_title": "Chief Executive Officer",
    "shares": 166666.0,
    "price_per_share": 3.0,
    "transaction_date": "2026-12-18",
    "total_value": 499998.0
+  },
+  {
+   "company_name": "Bradbury Capital Inc.",
+   "ticker": "BBCI",
+   "insider_name": "LOO SEE YUEN",
+   "insider_title": "Chief Executive Officer",
+   "shares": 19000.0,
+   "price_per_share": 4.08,
+   "transaction_date": "2026-12-18",
+   "total_value": 77520.0
+  },
+  {
+   "company_name": "Bradbury Capital Inc.",
+   "ticker": "BBCI",
+   "insider_name": "LOO SEE YUEN",
+   "insider_title": "Chief Executive Officer",
+   "shares": 20358.0,
+   "price_per_share": 3.43,
+   "transaction_date": "2026-12-21",
+   "total_value": 69827.94
+  },
+  {
+   "company_name": "Bradbury Capital Inc.",
+   "ticker": "BBCI",
+   "insider_name": "LOO SEE YUEN",
+   "insider_title": "Chief Executive Officer",
+   "shares": 20000.0,
+   "price_per_share": 3.55,
+   "transaction_date": "2026-12-22",
+   "total_value": 71000.0
+  },
+  {
+   "company_name": "Bradbury Capital Inc.",
+   "ticker": "BBCI",
+   "insider_name": "LOO SEE YUEN",
+   "insider_title": "Chief Executive Officer",
+   "shares": 20676.0,
+   "price_per_share": 3.96,
+   "transaction_date": "2026-12-23",
+   "total_value": 81876.96
+  },
+  {
+   "company_name": "Bradbury Capital Inc.",
+   "ticker": "BBCI",
+   "insider_name": "LOO SEE YUEN",
+   "insider_title": "Chief Executive Officer",
+   "shares": 15000.0,
+   "price_per_share": 3.83,
+   "transaction_date": "2026-12-24",
+   "total_value": 57450.0
   },
   {
    "company_name": "BANK BRADESCO",
@@ -5447,6 +5527,16 @@
    "total_value": 747935.5
   },
   {
+   "company_name": "Bluerock Private Real Estate Fund",
+   "ticker": "BPRE",
+   "insider_name": "KAMFAR RAMIN",
+   "insider_title": "Director",
+   "shares": 30000.0,
+   "price_per_share": 11.5082,
+   "transaction_date": "2026-12-24",
+   "total_value": 345246.0
+  },
+  {
    "company_name": "Princeton Bancorp, Inc.",
    "ticker": "BPRN",
    "insider_name": "TUCHMAN MARTIN",
@@ -6615,6 +6705,36 @@
    "price_per_share": 10.09,
    "transaction_date": "2026-12-14",
    "total_value": 80720.0
+  },
+  {
+   "company_name": "Calidi Biotherapeutics, Inc.",
+   "ticker": "CLDI",
+   "insider_name": "Poma Eric E",
+   "insider_title": "Chief Executive Officer",
+   "shares": 157895.0,
+   "price_per_share": 0.95,
+   "transaction_date": "2026-12-23",
+   "total_value": 150000.25
+  },
+  {
+   "company_name": "Calidi Biotherapeutics, Inc.",
+   "ticker": "CLDI",
+   "insider_name": "Leftwich Scott",
+   "insider_title": "Director",
+   "shares": 526316.0,
+   "price_per_share": 0.95,
+   "transaction_date": "2026-12-23",
+   "total_value": 500000.2
+  },
+  {
+   "company_name": "Calidi Biotherapeutics, Inc.",
+   "ticker": "CLDI",
+   "insider_name": "Schoeneck James A",
+   "insider_title": "Director",
+   "shares": 315789.0,
+   "price_per_share": 0.95,
+   "transaction_date": "2026-12-23",
+   "total_value": 299999.55
   },
   {
    "company_name": "CLEVELAND-CLIFFS INC.",
@@ -10387,6 +10507,16 @@
    "total_value": 246955.38
   },
   {
+   "company_name": "Fitness Champs Holdings Ltd",
+   "ticker": "FCHL",
+   "insider_name": "Lee Joyce Jue Hui",
+   "insider_title": "CEO & Director",
+   "shares": 130000.0,
+   "price_per_share": 0.56,
+   "transaction_date": "2026-12-17",
+   "total_value": 72800.0
+  },
+  {
    "company_name": "FIRST CITIZENS BANCSHARES INC /DE/",
    "ticker": "FCNCA",
    "insider_name": "Morais Diane E.",
@@ -11575,6 +11705,16 @@
    "price_per_share": 1.12,
    "transaction_date": "2026-11-19",
    "total_value": 112000.0
+  },
+  {
+   "company_name": "Gemini Space Station, Inc.",
+   "ticker": "GEMI",
+   "insider_name": "Winklevoss Capital Fund, LLC",
+   "insider_title": "Director",
+   "shares": 1183462.0,
+   "price_per_share": 1.25,
+   "transaction_date": "2026-12-23",
+   "total_value": 1479327.5
   },
   {
    "company_name": "GERON CORP",
@@ -16507,6 +16647,26 @@
    "total_value": 141728.69
   },
   {
+   "company_name": "LexinFintech Holdings Ltd.",
+   "ticker": "LX",
+   "insider_name": "Xiao Wenjie",
+   "insider_title": "Chief Executive Officer",
+   "shares": 100000.0,
+   "price_per_share": 0.96,
+   "transaction_date": "2026-12-22",
+   "total_value": 96000.0
+  },
+  {
+   "company_name": "LexinFintech Holdings Ltd.",
+   "ticker": "LX",
+   "insider_name": "Xiao Wenjie",
+   "insider_title": "Chief Executive Officer",
+   "shares": 73449.0,
+   "price_per_share": 1.091,
+   "transaction_date": "2026-12-23",
+   "total_value": 80132.86
+  },
+  {
    "company_name": "MID AMERICA APARTMENT COMMUNITIES INC.",
    "ticker": "MAA",
    "insider_name": "Hill Adrian",
@@ -16935,6 +17095,16 @@
    "price_per_share": 15.6,
    "transaction_date": "2026-09-02",
    "total_value": 312000.0
+  },
+  {
+   "company_name": "TPG Mortgage Investment Trust, Inc.",
+   "ticker": "MITT",
+   "insider_name": "Smith Nicholas P",
+   "insider_title": "Chief Investment Officer",
+   "shares": 183000.0,
+   "price_per_share": 4.332,
+   "transaction_date": "2026-12-24",
+   "total_value": 792756.0
   },
   {
    "company_name": "MARKEL GROUP INC.",
@@ -24597,6 +24767,56 @@
    "total_value": 103587.68
   },
   {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 1500.0,
+   "price_per_share": 126.628,
+   "transaction_date": "2026-12-23",
+   "total_value": 189942.0
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 5157.0,
+   "price_per_share": 125.8073,
+   "transaction_date": "2026-12-23",
+   "total_value": 648788.25
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 6743.0,
+   "price_per_share": 125.0414,
+   "transaction_date": "2026-12-23",
+   "total_value": 843154.16
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 8487.0,
+   "price_per_share": 128.1992,
+   "transaction_date": "2026-12-24",
+   "total_value": 1088026.61
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 4818.0,
+   "price_per_share": 128.7706,
+   "transaction_date": "2026-12-24",
+   "total_value": 620416.75
+  },
+  {
    "company_name": "TELA Bio, Inc.",
    "ticker": "TELA",
    "insider_name": "Capper Joseph H",
@@ -25397,6 +25617,16 @@
    "total_value": 62850.0
   },
   {
+   "company_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "ticker": "TSM",
+   "insider_name": "Yuan Lipen",
+   "insider_title": "VP",
+   "shares": 1000.0,
+   "price_per_share": 64.46,
+   "transaction_date": "2026-12-23",
+   "total_value": 64460.0
+  },
+  {
    "company_name": "TYSON FOODS, INC.",
    "ticker": "TSN",
    "insider_name": "Schomburger Jeffrey K",
@@ -26125,6 +26355,36 @@
    "price_per_share": 25.1925,
    "transaction_date": "2026-12-17",
    "total_value": 1692003.88
+  },
+  {
+   "company_name": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "ticker": "UTI",
+   "insider_name": "Coliseum Capital Management, LLC",
+   "insider_title": "Director",
+   "shares": 187125.0,
+   "price_per_share": 26.3593,
+   "transaction_date": "2026-12-23",
+   "total_value": 4932484.01
+  },
+  {
+   "company_name": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "ticker": "UTI",
+   "insider_name": "Coliseum Capital Management, LLC",
+   "insider_title": "Director",
+   "shares": 248390.0,
+   "price_per_share": 26.4654,
+   "transaction_date": "2026-12-24",
+   "total_value": 6573740.71
+  },
+  {
+   "company_name": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "ticker": "UTI",
+   "insider_name": "Coliseum Capital Management, LLC",
+   "insider_title": "Director",
+   "shares": 515098.0,
+   "price_per_share": 26.67,
+   "transaction_date": "2026-12-28",
+   "total_value": 13737663.66
   },
   {
    "company_name": "UTAH MEDICAL PRODUCTS INC",
@@ -27027,6 +27287,16 @@
    "total_value": 134516.2
   },
   {
+   "company_name": "Institutional Investment Strategy Fund",
+   "ticker": "XIVYX",
+   "insider_name": "O'Neil Brian Stephen",
+   "insider_title": "Director",
+   "shares": 13470.616,
+   "price_per_share": 12.67,
+   "transaction_date": "2026-12-16",
+   "total_value": 170672.7
+  },
+  {
    "company_name": "Chiron Real Estate Inc.",
    "ticker": "XRN",
    "insider_name": "Fitzgerald Charles",
@@ -27105,6 +27375,16 @@
    "price_per_share": 32.79,
    "transaction_date": "2026-12-03",
    "total_value": 299208.75
+  },
+  {
+   "company_name": "Chiron Real Estate Inc.",
+   "ticker": "XRN",
+   "insider_name": "HAWKINS PHILIP L",
+   "insider_title": "Director",
+   "shares": 3000.0,
+   "price_per_share": 37.9874,
+   "transaction_date": "2026-12-28",
+   "total_value": 113962.2
   },
   {
    "company_name": "XTI Aerospace, Inc.",
@@ -27245,6 +27525,16 @@
    "price_per_share": 0.1248,
    "transaction_date": "2026-12-22",
    "total_value": 88188.67
+  },
+  {
+   "company_name": "Yatsen Holding Ltd",
+   "ticker": "YSG",
+   "insider_name": "Yang Donghao",
+   "insider_title": "Chief Financial Officer",
+   "shares": 706640.0,
+   "price_per_share": 0.1256,
+   "transaction_date": "2026-12-23",
+   "total_value": 88753.98
   },
   {
    "company_name": "Yum China Holdings, Inc.",
