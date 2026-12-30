@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:59:55+00:00",
+ "generated_at": "2026-12-30T23:22:36+00:00",
  "defaults": {
   "min_purchase_value": 50000,
   "min_cluster_size": 2,
@@ -25515,16 +25515,6 @@
    "price_per_share": 4.2419,
    "transaction_date": "2026-09-29",
    "total_value": 267239.7
-  },
-  {
-   "company_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "ticker": "TSM",
-   "insider_name": "Fang Shu-Hua",
-   "insider_title": "SVP and GC",
-   "shares": 1000.0,
-   "price_per_share": 77.09,
-   "transaction_date": "2026-07-02",
-   "total_value": 77090.0
   },
   {
    "company_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
