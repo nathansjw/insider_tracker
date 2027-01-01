@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:57:46+00:00",
+ "generated_at": "2027-01-01T18:59:28+00:00",
  "defaults": {
   "min_purchase_value": 50000,
   "min_cluster_size": 2,
@@ -4237,6 +4237,36 @@
    "total_value": 1094488.62
   },
   {
+   "company_name": "Bambusa Therapeutics, Inc.",
+   "ticker": "BBTX",
+   "insider_name": "RA CAPITAL MANAGEMENT, L.P.",
+   "insider_title": "Director",
+   "shares": 87103.0,
+   "price_per_share": 14.79,
+   "transaction_date": "2026-12-30",
+   "total_value": 1288253.37
+  },
+  {
+   "company_name": "Bambusa Therapeutics, Inc.",
+   "ticker": "BBTX",
+   "insider_name": "RA CAPITAL MANAGEMENT, L.P.",
+   "insider_title": "Director",
+   "shares": 24646.0,
+   "price_per_share": 14.17,
+   "transaction_date": "2026-12-31",
+   "total_value": 349233.82
+  },
+  {
+   "company_name": "Bambusa Therapeutics, Inc.",
+   "ticker": "BBTX",
+   "insider_name": "RA CAPITAL MANAGEMENT, L.P.",
+   "insider_title": "Director",
+   "shares": 15000.0,
+   "price_per_share": 14.99,
+   "transaction_date": "2026-12-31",
+   "total_value": 224850.0
+  },
+  {
    "company_name": "BCB BANCORP INC",
    "ticker": "BCBP",
    "insider_name": "Chaudhry Jawad",
@@ -5595,6 +5625,36 @@
    "price_per_share": 11.6377,
    "transaction_date": "2026-12-28",
    "total_value": 872827.5
+  },
+  {
+   "company_name": "Bluerock Private Real Estate Fund",
+   "ticker": "BPRE",
+   "insider_name": "KAMFAR RAMIN",
+   "insider_title": "Director",
+   "shares": 75000.0,
+   "price_per_share": 11.8591,
+   "transaction_date": "2026-12-29",
+   "total_value": 889432.5
+  },
+  {
+   "company_name": "Bluerock Private Real Estate Fund",
+   "ticker": "BPRE",
+   "insider_name": "KAMFAR RAMIN",
+   "insider_title": "Director",
+   "shares": 75000.0,
+   "price_per_share": 11.8822,
+   "transaction_date": "2026-12-30",
+   "total_value": 891165.0
+  },
+  {
+   "company_name": "Bluerock Private Real Estate Fund",
+   "ticker": "BPRE",
+   "insider_name": "KAMFAR RAMIN",
+   "insider_title": "Director",
+   "shares": 43000.0,
+   "price_per_share": 11.6152,
+   "transaction_date": "2026-12-31",
+   "total_value": 499453.6
   },
   {
    "company_name": "Princeton Bancorp, Inc.",
@@ -7941,6 +8001,16 @@
    "ticker": "CRVO",
    "insider_name": "ALAM JOHN J",
    "insider_title": "CEO & President",
+   "shares": 76319.0,
+   "price_per_share": 1.53,
+   "transaction_date": "2026-11-18",
+   "total_value": 116768.07
+  },
+  {
+   "company_name": "CervoMed Inc.",
+   "ticker": "CRVO",
+   "insider_name": "Gregoire Sylvie",
+   "insider_title": "Director",
    "shares": 76319.0,
    "price_per_share": 1.53,
    "transaction_date": "2026-11-18",
@@ -17717,6 +17787,16 @@
    "total_value": 120000.0
   },
   {
+   "company_name": "Mega Matrix Inc",
+   "ticker": "MPU",
+   "insider_name": "Demir Yaman",
+   "insider_title": "Director",
+   "shares": 95000.0,
+   "price_per_share": 1.21,
+   "transaction_date": "2026-12-30",
+   "total_value": 114950.0
+  },
+  {
    "company_name": "Millrose Properties, Inc.",
    "ticker": "MRP",
    "insider_name": "Gorson Matthew B.",
@@ -18175,6 +18255,26 @@
    "price_per_share": 2.61,
    "transaction_date": "2026-09-30",
    "total_value": 65250.0
+  },
+  {
+   "company_name": "National Energy Services Reunited Corp.",
+   "ticker": "NESR",
+   "insider_name": "Al-Nowais Yousif Mohammed Ali Nasser",
+   "insider_title": "Director",
+   "shares": 229975.0,
+   "price_per_share": 21.7414,
+   "transaction_date": "2026-12-29",
+   "total_value": 4999978.46
+  },
+  {
+   "company_name": "National Energy Services Reunited Corp.",
+   "ticker": "NESR",
+   "insider_name": "Al-Nowais Yousif Mohammed Ali Nasser",
+   "insider_title": "Director",
+   "shares": 238478.0,
+   "price_per_share": 21.4961,
+   "transaction_date": "2026-12-30",
+   "total_value": 5126346.94
   },
   {
    "company_name": "NGL Energy Partners LP",
@@ -25235,6 +25335,76 @@
    "price_per_share": 128.4304,
    "transaction_date": "2026-12-29",
    "total_value": 829275.09
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 2800.0,
+   "price_per_share": 130.4871,
+   "transaction_date": "2026-12-30",
+   "total_value": 365363.88
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 5737.0,
+   "price_per_share": 128.3061,
+   "transaction_date": "2026-12-30",
+   "total_value": 736092.1
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 1600.0,
+   "price_per_share": 129.7556,
+   "transaction_date": "2026-12-30",
+   "total_value": 207608.96
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 3263.0,
+   "price_per_share": 127.4598,
+   "transaction_date": "2026-12-30",
+   "total_value": 415901.33
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 6775.0,
+   "price_per_share": 127.2613,
+   "transaction_date": "2026-12-31",
+   "total_value": 862195.31
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 5075.0,
+   "price_per_share": 126.5128,
+   "transaction_date": "2026-12-31",
+   "total_value": 642052.46
+  },
+  {
+   "company_name": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insider_name": "Cannon-Brookes Michael",
+   "insider_title": "CEO, Co-Founder",
+   "shares": 1550.0,
+   "price_per_share": 128.212,
+   "transaction_date": "2026-12-31",
+   "total_value": 198728.6
   },
   {
    "company_name": "TELA Bio, Inc.",
